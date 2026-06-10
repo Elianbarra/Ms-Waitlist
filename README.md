@@ -4,7 +4,7 @@ Microservicio simple de gestión de waitlist con Spring Boot 3.3, Java 21 y Grad
 
 ---
 
-## 📋 Tabla de contenidos
+## Tabla de contenidos
 
 1. [Stack tecnológico](#stack-tecnológico)
 2. [Estructura del proyecto](#estructura-del-proyecto)
@@ -19,7 +19,7 @@ Microservicio simple de gestión de waitlist con Spring Boot 3.3, Java 21 y Grad
 
 ---
 
-## 🛠 Stack tecnológico
+## Stack tecnológico
 
 | Tecnología | Versión | Propósito |
 |-----------|---------|----------|
@@ -33,7 +33,7 @@ Microservicio simple de gestión de waitlist con Spring Boot 3.3, Java 21 y Grad
 
 ---
 
-## 📂 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 ms-waitlist/
@@ -79,7 +79,7 @@ ms-waitlist/
 
 ---
 
-## 🎯 Patrones de diseño
+## Patrones de diseño
 
 Se utilizan **exactamente 2 patrones** para mantener la arquitectura limpia y sin complejidad innecesaria:
 
@@ -134,7 +134,7 @@ Devuelve WaitlistTier.PRIORITY
 
 ---
 
-## 🔌 Endpoints
+## Endpoints
 
 ### `POST /api/waitlist`
 
@@ -218,7 +218,7 @@ Devuelve WaitlistTier.PRIORITY
 
 ---
 
-## 📊 Modelos de datos
+## Modelos de datos
 
 ### `WaitlistEntry` (Record)
 
@@ -262,7 +262,7 @@ enum WaitlistStatus {
 
 ---
 
-## 🚀 Ejecución local
+## Ejecución local
 
 ### Prerrequisitos
 
@@ -303,7 +303,7 @@ BUILD SUCCESSFUL
 
 ---
 
-## 🐳 Docker
+## Docker
 
 ### Build y run con Docker Compose
 
@@ -341,7 +341,7 @@ FROM eclipse-temurin:21-jre-alpine
 
 ---
 
-## ☸️ Kubernetes
+## Kubernetes
 
 ### 1. Build y push de la imagen
 
@@ -389,7 +389,7 @@ kubectl port-forward -n waitlist svc/waitlist-api 8080:80
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ### Tests incluidos
 
@@ -420,7 +420,7 @@ void shouldCreateWaitlistEntry() {
 
 ---
 
-## 📝 Ejemplos de uso
+## Ejemplos de uso
 
 ### Ejemplo 1: Agregar entrada STANDARD
 
@@ -473,7 +473,7 @@ curl http://localhost:8080/api/waitlist/123e4567-e89b-12d3-a456-426614174000
 
 ---
 
-## 🏗️ Decisiones arquitectónicas
+## Decisiones arquitectónicas
 
 | Decisión | Razón |
 |----------|-------|
@@ -486,22 +486,6 @@ curl http://localhost:8080/api/waitlist/123e4567-e89b-12d3-a456-426614174000
 | **Multi-stage Docker** | Imagen final compacta |
 | **Alpine Linux** | Base pequeña y segura |
 
----
 
-## 🔧 Próximas mejoras sugeridas
-
-- [ ] Agregar persistencia con PostgreSQL + Liquibase
-- [ ] Health checks y readiness/liveness probes en K8s
-- [ ] OpenAPI/Swagger documentation
-- [ ] Logging centralizado (SLF4J + Logback)
-- [ ] Metrics con Micrometer + Prometheus
-- [ ] CircuitBreaker para resiliencia
-- [ ] Tests de integración con testcontainers
-
----
-
-## 📄 Licencia
-
-MIT
 
 
